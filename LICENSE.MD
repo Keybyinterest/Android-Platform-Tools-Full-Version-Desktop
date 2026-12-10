@@ -6,18 +6,17 @@ Android Platform Tools — Windows setup and configuration · Premium workspace 
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Android Platform Tools** for Windows.
+> **This is the download page.** Use the link below to get **Android Platform Tools** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[yuxfcacmgtn.moltora.com](https://yuxfcacmgtn.moltora.com/)** |
-| **Full URL** | `https://yuxfcacmgtn.moltora.com/` |
+| **Direct link** | **[Download](https://dokeoobjxdg.stelvano.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[yuxfcacmgtn.moltora.com](https://yuxfcacmgtn.moltora.com/)** in your browser
+1. Open **[Install](https://dokeoobjxdg.stelvano.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
